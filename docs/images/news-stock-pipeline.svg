@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <rect width="880" height="260" rx="14" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="28" y="36" font-size="16.5" font-weight="700" fill="#0F172A">네이버 금융 뉴스 수집 · KcELECTRA 추론 · 영업일 종가 대조 파이프라인 및 사후 감사 경계</text>
+  <text x="28" y="56" font-size="12" fill="#475569">전산통계학 5인 팀 실습 본인 구현 3종 스크립트 흐름 및 2026.02 사후 코드 감사 식별 항목</text>
+
+  <rect x="28" y="78" width="255" height="154" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="44" y="104" font-size="13.5" font-weight="700" fill="#1D4ED8">1. Naver_Crawling.py</text>
+  <text x="44" y="128" font-size="11.5" fill="#334155">• SM엔터 아티스트 키워드 5종 검색</text>
+  <text x="44" y="148" font-size="11.5" fill="#334155">• 기사 본문 104건 · 고유 35일 수집</text>
+  <text x="44" y="168" font-size="11.5" fill="#334155">• HTML 태그·특수문자 클렌징</text>
+  <text x="44" y="196" font-size="10.5" fill="#64748B">* 저작권 준수로 원문 CSV 미수록</text>
+
+  <rect x="312" y="78" width="255" height="154" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.5"/>
+  <text x="328" y="104" font-size="13.5" font-weight="700" fill="#6D28D9">2. Sentiment_Analysis.py</text>
+  <text x="328" y="128" font-size="11.5" fill="#334155">• beomi/KcELECTRA-base-v2022</text>
+  <text x="328" y="148" font-size="11.5" fill="#334155">• max_length=128 배치 추론</text>
+  <text x="328" y="168" font-size="11.5" fill="#334155">• 일자별 평균 점수 CSV 집계</text>
+  <text x="328" y="196" font-size="10.5" fill="#B45309">* 감사 식별: 미파인튜닝 분류 헤드 경계</text>
+
+  <rect x="596" y="78" width="256" height="154" rx="10" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.5"/>
+  <text x="612" y="104" font-size="13.5" font-weight="700" fill="#047857">3. Comparing_Actual_Stock.py</text>
+  <text x="612" y="128" font-size="11.5" fill="#334155">• FinanceDataReader 종가 로드</text>
+  <text x="612" y="148" font-size="11.5" fill="#334155">• 비영업일 뉴스 → 영업일 날짜 결합</text>
+  <text x="612" y="168" font-size="11.5" fill="#334155">• 시계열 추이 대조 플롯 생성</text>
+  <text x="612" y="196" font-size="10.5" fill="#065F46">* 후속 LoRA 미세조정 실습 동기 연결</text>
+</svg>
